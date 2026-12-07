@@ -10,7 +10,15 @@
 
 **一个能一直操作的多 Agent 电商运营平台，不是跑一次就结束的脚本。** 5 个专职 Agent、意图路由、串行编排、确定性合规闸门、人工审批门、全链路事件流、内置评测中心。输入一句业务指令，就能看到「路由 → 计划 → 工具调用 → 代码闸门 → 审批 → 留痕」的完整控制流。
 
-> 面试演示项目（demo），不是生产系统。刻意不做聊天机器人：重点放在**可证伪的评测、可控的副作用、可解释的失败**。所有截图都是真实浏览器实拍，页面数字来自本机真实运行，非设计稿、非手写示例。
+> **本项目为个人 demo 作品**，用于技术验证与学习交流；不是生产系统，也不代表任何公司或团队的产品。刻意不做聊天机器人：重点放在**可证伪的评测、可控的副作用、可解释的失败**。所有截图都是真实浏览器实拍，页面数字来自本机真实运行，非设计稿、非手写示例。
+
+---
+
+## 项目定位：现在是什么，做成成品会是什么样
+
+**现在是什么**：一个可交互的多 Agent 电商运营平台原型。输入一句业务指令，系统按意图路由把任务派给 5 个专职 Agent 串行执行，中间有代码级合规闸门与人工审批门，每一步留 Trace，并配 80 条离线评测集。数据源是本地演示语料，LLM 默认走 Mock，状态存于内存。它验证的是「多 Agent 分工 + 确定性管控 + 全链路可回放」这条控制流能否成立。
+
+**做成成品会是什么样**：接 ERP/PIM 商品主数据与平台 API，政策法规库带版本、汇率与物流实时数据；任务、会话、审批记录、资产包落数据库；RBAC 与多店铺数据隔离写在服务端；批量任务走队列、重试、幂等与失败回放；LLM 网关接真实模型并按 SKU 记账；线上被拦 case 回流成评测回归。落地建议先切最轻的形态 A「上架前合规预检」——只出审查报告、不写平台、不改价。完整差距清单、三种成品形态与分期退出条件见 [`docs/PRODUCT_ROADMAP.md`](docs/PRODUCT_ROADMAP.md)（该文档为规划，非已实现功能）。
 
 ---
 
@@ -43,9 +51,9 @@
 
 ## 30 秒跑起来（三种方式，都不需要 API key）
 
-**方式一 · 双击就开**：打开 [`web/preview.html`](web/preview.html)。自包含单文件，内嵌一次真实平台运行的预录数据，离线可看、可直接发给面试官。
+**方式一 · 双击就开**：打开 [`web/preview.html`](web/preview.html)。自包含单文件，内嵌一次真实平台运行的预录数据，离线可看，无需服务与联网。
 
-**方式二 · 可交互（推荐演示）**：
+**方式二 · 可交互（推荐）**：
 
 ```bash
 python -m src.server
@@ -54,7 +62,7 @@ python -m src.server
 
 只用 Python 标准库，**不需要 `pip install`**。启动后是一个可持续操作的工作台：发指令、切视图、批准写操作、回看 Trace。若本机有 Docker，也可 `docker compose up`。
 
-**方式三 · 公开链接**：push 到 GitHub 后，在 `Settings → Pages → Build and deployment` 选 `main` 分支的 `/docs` 目录，即可拿到 `https://<用户名>.github.io/<仓库名>/`。[`docs/index.html`](docs/index.html) 已是同一份自包含页面，面试官不用 clone 也能打开。
+**方式三 · 公开链接**：push 到 GitHub 后，在 `Settings → Pages → Build and deployment` 选 `main` 分支的 `/docs` 目录，即可拿到 `https://<用户名>.github.io/<仓库名>/`。[`docs/index.html`](docs/index.html) 已是同一份自包含页面，无需 clone 也能打开。
 
 > 静态演示数据由 `python scripts/record_offline_demo.py` 从 `AgentPlatform` 真实运行录制（6 段对话 / 4 次知识检索 / 6 个会话），不是手写的 fixture。
 
@@ -92,7 +100,7 @@ python -m src.server
 | 8 | 点「任务记录」→ 任一「查看 Trace」 | 多行会话表格 + 展开的完整事件时间线（含 36 条事件的多 Agent 协作会话） | [08](screenshots/08-sessions-trace.png) |
 | 9 | 点「评测中心」 | 80 条用例、四组检索 Recall@5 / MRR 对比、闸门 25/25、拒答对照组 | [09](screenshots/09-eval.png) |
 
-可照抄的逐步说明、每张图的讲解词、以及「面试官会追问什么」见 [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md)。
+逐步操作说明见 [`docs/DEMO_GUIDE.md`](docs/DEMO_GUIDE.md)。
 
 ---
 
@@ -170,7 +178,7 @@ curl -s -X POST http://127.0.0.1:8000/api/chat \
 | 降级与成本 | 网关失败回退确定性模板并标记 `degraded`；成本行写进评测报告 |
 | 工程化门面 | CI 跑测试 + 评测 + 离线产物校验、Mermaid 图、ADR、失败模式章节、9 张实拍图 |
 
-**核心判断**：能连追三层的项目才唬得住人 —— 为什么这么设计、怎么证明有效、挂了怎么办。每一项都对应一份可打开的证据。
+**核心判断**：设计要经得起三层追问 —— 为什么这么设计、怎么证明有效、挂了怎么办。每一项都对应一份可打开的证据。
 
 ---
 
@@ -310,7 +318,7 @@ git push -u origin main
 
 > 网页端先建一个**空仓库**（不要勾 README / LICENSE / .gitignore），否则 push 会冲突。
 
-push 后：`Settings → Pages → main 分支 /docs` → 得到公开演示链接，可直接发给面试官。`screenshots/` 已一并提交，README 里的图片在 GitHub 上会直接显示。
+push 后：`Settings → Pages → main 分支 /docs` → 得到公开演示链接。`screenshots/` 已一并提交，README 里的图片在 GitHub 上会直接显示。
 
 
 ## 边界（不做什么）

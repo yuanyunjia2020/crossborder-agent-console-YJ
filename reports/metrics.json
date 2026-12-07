@@ -70,8 +70,8 @@
   "e2e": {
     "runs": 20,
     "blocked_runs": 0,
-    "latency_p95_ms": 0.079,
-    "latency_mean_ms": 0.0673,
+    "latency_p95_ms": 0.111,
+    "latency_mean_ms": 0.0737,
     "cost_mock_cny_per_run": 0.0,
     "cost_real_estimate_cny_per_run": 0.004764,
     "cost_note": "真实模型成本为按 token 与配置单价的估算值，未实跑真实 API",

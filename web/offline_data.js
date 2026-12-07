@@ -166,8 +166,8 @@ window.OFFLINE_DATA = {
       "e2e": {
         "runs": 20,
         "blocked_runs": 0,
-        "latency_p95_ms": 0.095,
-        "latency_mean_ms": 0.0677,
+        "latency_p95_ms": 0.079,
+        "latency_mean_ms": 0.0673,
         "cost_mock_cny_per_run": 0.0,
         "cost_real_estimate_cny_per_run": 0.004764,
         "cost_note": "真实模型成本为按 token 与配置单价的估算值，未实跑真实 API",
@@ -180,46 +180,46 @@ window.OFFLINE_DATA = {
     },
     "recent": [
       {
-        "id": "8ead3da85a",
+        "id": "a4243fd66a",
         "title": "生成美国站英文 Listing",
         "tasks": 1,
         "events": 6,
-        "created_at": "2026-12-07T21:16:17"
+        "created_at": "2026-12-07T21:41:14"
       },
       {
-        "id": "e454ef2f75",
+        "id": "04bb0a9671",
         "title": "生成退换货 FAQ",
         "tasks": 1,
         "events": 6,
-        "created_at": "2026-12-07T21:16:17"
+        "created_at": "2026-12-07T21:41:14"
       },
       {
-        "id": "eea8cab3f5",
+        "id": "6be4a8866d",
         "title": "分析这款保温杯的评论卖点",
         "tasks": 1,
         "events": 6,
-        "created_at": "2026-12-07T21:16:17"
+        "created_at": "2026-12-07T21:41:14"
       },
       {
-        "id": "496bfb3064",
+        "id": "f0c45974b2",
         "title": "给这款杯子算美国站建议价",
         "tasks": 1,
         "events": 5,
-        "created_at": "2026-12-07T21:16:17"
+        "created_at": "2026-12-07T21:41:14"
       },
       {
-        "id": "f265a0e4d2",
+        "id": "9822ba6108",
         "title": "审查文案：This is the best tu",
         "tasks": 1,
         "events": 7,
-        "created_at": "2026-12-07T21:16:17"
+        "created_at": "2026-12-07T21:41:14"
       },
       {
-        "id": "a33b74dedc",
+        "id": "4f575d4922",
         "title": "帮我把这款保温杯上架到美国站",
         "tasks": 1,
         "events": 23,
-        "created_at": "2026-12-07T21:16:17"
+        "created_at": "2026-12-07T21:41:14"
       }
     ]
   },
@@ -295,8 +295,8 @@ window.OFFLINE_DATA = {
     "e2e": {
       "runs": 20,
       "blocked_runs": 0,
-      "latency_p95_ms": 0.095,
-      "latency_mean_ms": 0.0677,
+      "latency_p95_ms": 0.079,
+      "latency_mean_ms": 0.0673,
       "cost_mock_cny_per_run": 0.0,
       "cost_real_estimate_cny_per_run": 0.004764,
       "cost_note": "真实模型成本为按 token 与配置单价的估算值，未实跑真实 API",
@@ -309,25 +309,25 @@ window.OFFLINE_DATA = {
   },
   "sessions": [
     {
-      "id": "a33b74dedc",
+      "id": "4f575d4922",
       "title": "帮我把这款保温杯上架到美国站",
       "messages": [
         {
           "role": "user",
           "content": "帮我把这款保温杯上架到美国站",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         },
         {
           "role": "assistant",
           "content": "[选品分析师] 从 5 条评论中提炼出 5 个高频卖点，竞品均价 24.47 USD。差异化机会集中在颜色规格与容量选择。 [Listing 文案官] 已生成 en-US 版本 Listing 草稿，结构校验通过。参数全部取自商品原始资料，未做数值推断。 [合规审查官] 合规闸门通过：未发现违规词或编造参数，文案可进入定价环节。 判定由代码执行，不由模型自评。 [定价策略师] 建议售价 17.77 USD：成本底线 15.45，竞品均价 24.47，取两者约束后的较小值。 [客服主管] 已生成 2 条客服 FAQ 草稿。写入知识库属于有副作用的操作，需要人工批准——点右侧「批准写入」后才会真正落库。",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         }
       ],
       "events": [
         {
           "seq": 1,
-          "ts": "2026-12-07T21:16:17.336",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.917",
+          "session_id": "4f575d4922",
           "agent": "orchestrator",
           "kind": "route",
           "title": "意图路由",
@@ -348,8 +348,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 2,
-          "ts": "2026-12-07T21:16:17.336",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.917",
+          "session_id": "4f575d4922",
           "agent": "orchestrator",
           "kind": "plan",
           "title": "生成执行计划",
@@ -367,8 +367,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 3,
-          "ts": "2026-12-07T21:16:17.336",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.917",
+          "session_id": "4f575d4922",
           "agent": "sourcing",
           "kind": "agent_start",
           "title": "选品分析师 接手",
@@ -384,8 +384,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 4,
-          "ts": "2026-12-07T21:16:17.337",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "sourcing",
           "kind": "tool_call",
           "title": "review_mining",
@@ -405,8 +405,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 5,
-          "ts": "2026-12-07T21:16:17.337",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "sourcing",
           "kind": "tool_call",
           "title": "competitor_scan",
@@ -420,8 +420,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 6,
-          "ts": "2026-12-07T21:16:17.337",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "sourcing",
           "kind": "agent_end",
           "title": "选品结论已生成",
@@ -433,15 +433,15 @@ window.OFFLINE_DATA = {
               "matte",
               "finish"
             ],
-            "latency_ms": 1.89
+            "latency_ms": 1.847
           },
           "latency_ms": 0.0,
           "cost_cny": 0.0
         },
         {
           "seq": 7,
-          "ts": "2026-12-07T21:16:17.337",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "listing",
           "kind": "agent_start",
           "title": "Listing 文案官 接手",
@@ -458,8 +458,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 8,
-          "ts": "2026-12-07T21:16:17.337",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "listing",
           "kind": "tool_call",
           "title": "generate_listing",
@@ -473,8 +473,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 9,
-          "ts": "2026-12-07T21:16:17.338",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "listing",
           "kind": "tool_call",
           "title": "validate_schema",
@@ -488,8 +488,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 10,
-          "ts": "2026-12-07T21:16:17.338",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "listing",
           "kind": "agent_end",
           "title": "Listing 草稿已生成",
@@ -502,8 +502,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 11,
-          "ts": "2026-12-07T21:16:17.338",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.919",
+          "session_id": "4f575d4922",
           "agent": "compliance",
           "kind": "agent_start",
           "title": "合规审查官 接手",
@@ -520,8 +520,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 12,
-          "ts": "2026-12-07T21:16:17.338",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.920",
+          "session_id": "4f575d4922",
           "agent": "compliance",
           "kind": "tool_call",
           "title": "check_banned_terms",
@@ -535,8 +535,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 13,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "compliance",
           "kind": "tool_call",
           "title": "rag_lookup",
@@ -555,8 +555,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 14,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "compliance",
           "kind": "gate",
           "title": "闸门判定",
@@ -570,8 +570,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 15,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "pricing",
           "kind": "agent_start",
           "title": "定价策略师 接手",
@@ -588,8 +588,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 16,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "pricing",
           "kind": "tool_call",
           "title": "suggest_price",
@@ -603,8 +603,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 17,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "pricing",
           "kind": "agent_end",
           "title": "定价建议已生成",
@@ -617,8 +617,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 18,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "service",
           "kind": "agent_start",
           "title": "客服主管 接手",
@@ -634,8 +634,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 19,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "service",
           "kind": "tool_call",
           "title": "faq_generate",
@@ -648,8 +648,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 20,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "service",
           "kind": "approval_required",
           "title": "写操作等待人工批准",
@@ -657,15 +657,15 @@ window.OFFLINE_DATA = {
             "tool": "kb_write",
             "effect": "写入客服知识库",
             "count": 2,
-            "task_id": "64e0e7ef92"
+            "task_id": "a5301b81fb"
           },
           "latency_ms": 0.0,
           "cost_cny": 0.0
         },
         {
           "seq": 21,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "service",
           "kind": "agent_end",
           "title": "FAQ 草稿已生成（未写库）",
@@ -677,28 +677,28 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 22,
-          "ts": "2026-12-07T21:16:17.339",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "4f575d4922",
           "agent": "orchestrator",
           "kind": "result",
           "title": "任务完成",
           "detail": {
             "agents": 5,
-            "elapsed_ms": 4.196,
+            "elapsed_ms": 3.95,
             "blocked_at": null
           },
-          "latency_ms": 4.196,
+          "latency_ms": 3.95,
           "cost_cny": 0.0
         },
         {
           "seq": 23,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "a33b74dedc",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "4f575d4922",
           "agent": "service",
           "kind": "approval_granted",
           "title": "人工批准，知识条目已写入",
           "detail": {
-            "task_id": "64e0e7ef92",
+            "task_id": "a5301b81fb",
             "count": 2,
             "total_entries": 2
           },
@@ -709,25 +709,25 @@ window.OFFLINE_DATA = {
       "cost_cny": 0.0
     },
     {
-      "id": "f265a0e4d2",
+      "id": "9822ba6108",
       "title": "审查文案：This is the best tu",
       "messages": [
         {
           "role": "user",
           "content": "审查文案：This is the best tumbler",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         },
         {
           "role": "assistant",
           "content": "[合规审查官] 合规闸门拦截：发现 1 处违规词、0 处编造参数，下游上架动作已终止。 判定由代码执行，不由模型自评。",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         }
       ],
       "events": [
         {
           "seq": 1,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "9822ba6108",
           "agent": "orchestrator",
           "kind": "route",
           "title": "意图路由",
@@ -744,8 +744,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 2,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "9822ba6108",
           "agent": "compliance",
           "kind": "agent_start",
           "title": "合规审查官 接手",
@@ -762,8 +762,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 3,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.921",
+          "session_id": "9822ba6108",
           "agent": "compliance",
           "kind": "tool_call",
           "title": "check_banned_terms",
@@ -777,8 +777,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 4,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.922",
+          "session_id": "9822ba6108",
           "agent": "compliance",
           "kind": "tool_call",
           "title": "rag_lookup",
@@ -797,8 +797,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 5,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.922",
+          "session_id": "9822ba6108",
           "agent": "compliance",
           "kind": "gate",
           "title": "闸门判定",
@@ -812,8 +812,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 6,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.922",
+          "session_id": "9822ba6108",
           "agent": "orchestrator",
           "kind": "halt",
           "title": "流程因闸门阻断而终止",
@@ -826,42 +826,42 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 7,
-          "ts": "2026-12-07T21:16:17.340",
-          "session_id": "f265a0e4d2",
+          "ts": "2026-12-07T21:41:14.922",
+          "session_id": "9822ba6108",
           "agent": "orchestrator",
           "kind": "result",
           "title": "任务完成",
           "detail": {
             "agents": 1,
-            "elapsed_ms": 0.957,
+            "elapsed_ms": 0.937,
             "blocked_at": "compliance"
           },
-          "latency_ms": 0.957,
+          "latency_ms": 0.937,
           "cost_cny": 0.0
         }
       ],
       "cost_cny": 0.0
     },
     {
-      "id": "496bfb3064",
+      "id": "f0c45974b2",
       "title": "给这款杯子算美国站建议价",
       "messages": [
         {
           "role": "user",
           "content": "给这款杯子算美国站建议价",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         },
         {
           "role": "assistant",
           "content": "[定价策略师] 建议售价 17.77 USD：成本底线 15.45，竞品均价 24.47，取两者约束后的较小值。",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         }
       ],
       "events": [
         {
           "seq": 1,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "496bfb3064",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "f0c45974b2",
           "agent": "orchestrator",
           "kind": "route",
           "title": "意图路由",
@@ -878,8 +878,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 2,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "496bfb3064",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "f0c45974b2",
           "agent": "pricing",
           "kind": "agent_start",
           "title": "定价策略师 接手",
@@ -896,8 +896,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 3,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "496bfb3064",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "f0c45974b2",
           "agent": "pricing",
           "kind": "tool_call",
           "title": "suggest_price",
@@ -911,8 +911,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 4,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "496bfb3064",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "f0c45974b2",
           "agent": "pricing",
           "kind": "agent_end",
           "title": "定价建议已生成",
@@ -925,42 +925,42 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 5,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "496bfb3064",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "f0c45974b2",
           "agent": "orchestrator",
           "kind": "result",
           "title": "任务完成",
           "detail": {
             "agents": 1,
-            "elapsed_ms": 0.461,
+            "elapsed_ms": 0.593,
             "blocked_at": null
           },
-          "latency_ms": 0.461,
+          "latency_ms": 0.593,
           "cost_cny": 0.0
         }
       ],
       "cost_cny": 0.0
     },
     {
-      "id": "eea8cab3f5",
+      "id": "6be4a8866d",
       "title": "分析这款保温杯的评论卖点",
       "messages": [
         {
           "role": "user",
           "content": "分析这款保温杯的评论卖点",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         },
         {
           "role": "assistant",
           "content": "[选品分析师] 从 5 条评论中提炼出 5 个高频卖点，竞品均价 24.47 USD。差异化机会集中在颜色规格与容量选择。",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         }
       ],
       "events": [
         {
           "seq": 1,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "eea8cab3f5",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "6be4a8866d",
           "agent": "orchestrator",
           "kind": "route",
           "title": "意图路由",
@@ -977,8 +977,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 2,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "eea8cab3f5",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "6be4a8866d",
           "agent": "sourcing",
           "kind": "agent_start",
           "title": "选品分析师 接手",
@@ -994,8 +994,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 3,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "eea8cab3f5",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "6be4a8866d",
           "agent": "sourcing",
           "kind": "tool_call",
           "title": "review_mining",
@@ -1015,8 +1015,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 4,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "eea8cab3f5",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "6be4a8866d",
           "agent": "sourcing",
           "kind": "tool_call",
           "title": "competitor_scan",
@@ -1030,8 +1030,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 5,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "eea8cab3f5",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "6be4a8866d",
           "agent": "sourcing",
           "kind": "agent_end",
           "title": "选品结论已生成",
@@ -1043,49 +1043,49 @@ window.OFFLINE_DATA = {
               "matte",
               "finish"
             ],
-            "latency_ms": 0.106
+            "latency_ms": 0.175
           },
           "latency_ms": 0.0,
           "cost_cny": 0.0
         },
         {
           "seq": 6,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "eea8cab3f5",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "6be4a8866d",
           "agent": "orchestrator",
           "kind": "result",
           "title": "任务完成",
           "detail": {
             "agents": 1,
-            "elapsed_ms": 0.136,
+            "elapsed_ms": 0.241,
             "blocked_at": null
           },
-          "latency_ms": 0.136,
+          "latency_ms": 0.241,
           "cost_cny": 0.0
         }
       ],
       "cost_cny": 0.0
     },
     {
-      "id": "e454ef2f75",
+      "id": "04bb0a9671",
       "title": "生成退换货 FAQ",
       "messages": [
         {
           "role": "user",
           "content": "生成退换货 FAQ",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         },
         {
           "role": "assistant",
           "content": "[客服主管] 已生成 2 条客服 FAQ 草稿。写入知识库属于有副作用的操作，需要人工批准——点右侧「批准写入」后才会真正落库。",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         }
       ],
       "events": [
         {
           "seq": 1,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "e454ef2f75",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "04bb0a9671",
           "agent": "orchestrator",
           "kind": "route",
           "title": "意图路由",
@@ -1102,8 +1102,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 2,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "e454ef2f75",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "04bb0a9671",
           "agent": "service",
           "kind": "agent_start",
           "title": "客服主管 接手",
@@ -1119,8 +1119,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 3,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "e454ef2f75",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "04bb0a9671",
           "agent": "service",
           "kind": "tool_call",
           "title": "faq_generate",
@@ -1133,8 +1133,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 4,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "e454ef2f75",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "04bb0a9671",
           "agent": "service",
           "kind": "approval_required",
           "title": "写操作等待人工批准",
@@ -1142,15 +1142,15 @@ window.OFFLINE_DATA = {
             "tool": "kb_write",
             "effect": "写入客服知识库",
             "count": 2,
-            "task_id": "6081976191"
+            "task_id": "b4e87c5a72"
           },
           "latency_ms": 0.0,
           "cost_cny": 0.0
         },
         {
           "seq": 5,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "e454ef2f75",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "04bb0a9671",
           "agent": "service",
           "kind": "agent_end",
           "title": "FAQ 草稿已生成（未写库）",
@@ -1162,42 +1162,42 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 6,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "e454ef2f75",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "04bb0a9671",
           "agent": "orchestrator",
           "kind": "result",
           "title": "任务完成",
           "detail": {
             "agents": 1,
-            "elapsed_ms": 0.129,
+            "elapsed_ms": 0.249,
             "blocked_at": null
           },
-          "latency_ms": 0.129,
+          "latency_ms": 0.249,
           "cost_cny": 0.0
         }
       ],
       "cost_cny": 0.0
     },
     {
-      "id": "8ead3da85a",
+      "id": "a4243fd66a",
       "title": "生成美国站英文 Listing",
       "messages": [
         {
           "role": "user",
           "content": "生成美国站英文 Listing",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         },
         {
           "role": "assistant",
           "content": "[Listing 文案官] 已生成 en-US 版本 Listing 草稿，结构校验通过。参数全部取自商品原始资料，未做数值推断。",
-          "ts": "2026-12-07T21:16:17"
+          "ts": "2026-12-07T21:41:14"
         }
       ],
       "events": [
         {
           "seq": 1,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "8ead3da85a",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "a4243fd66a",
           "agent": "orchestrator",
           "kind": "route",
           "title": "意图路由",
@@ -1214,8 +1214,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 2,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "8ead3da85a",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "a4243fd66a",
           "agent": "listing",
           "kind": "agent_start",
           "title": "Listing 文案官 接手",
@@ -1232,8 +1232,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 3,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "8ead3da85a",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "a4243fd66a",
           "agent": "listing",
           "kind": "tool_call",
           "title": "generate_listing",
@@ -1247,8 +1247,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 4,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "8ead3da85a",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "a4243fd66a",
           "agent": "listing",
           "kind": "tool_call",
           "title": "validate_schema",
@@ -1262,8 +1262,8 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 5,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "8ead3da85a",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "a4243fd66a",
           "agent": "listing",
           "kind": "agent_end",
           "title": "Listing 草稿已生成",
@@ -1276,17 +1276,17 @@ window.OFFLINE_DATA = {
         },
         {
           "seq": 6,
-          "ts": "2026-12-07T21:16:17.341",
-          "session_id": "8ead3da85a",
+          "ts": "2026-12-07T21:41:14.923",
+          "session_id": "a4243fd66a",
           "agent": "orchestrator",
           "kind": "result",
           "title": "任务完成",
           "detail": {
             "agents": 1,
-            "elapsed_ms": 0.081,
+            "elapsed_ms": 0.105,
             "blocked_at": null
           },
-          "latency_ms": 0.081,
+          "latency_ms": 0.105,
           "cost_cny": 0.0
         }
       ],
@@ -1298,7 +1298,7 @@ window.OFFLINE_DATA = {
       "key": "上架",
       "message": "帮我把这款保温杯上架到美国站",
       "result": {
-        "session_id": "a33b74dedc",
+        "session_id": "4f575d4922",
         "agent": {
           "id": "sourcing",
           "name": "选品分析师",
@@ -1556,8 +1556,8 @@ window.OFFLINE_DATA = {
         "events": [
           {
             "seq": 1,
-            "ts": "2026-12-07T21:16:17.336",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.917",
+            "session_id": "4f575d4922",
             "agent": "orchestrator",
             "kind": "route",
             "title": "意图路由",
@@ -1578,8 +1578,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 2,
-            "ts": "2026-12-07T21:16:17.336",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.917",
+            "session_id": "4f575d4922",
             "agent": "orchestrator",
             "kind": "plan",
             "title": "生成执行计划",
@@ -1597,8 +1597,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 3,
-            "ts": "2026-12-07T21:16:17.336",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.917",
+            "session_id": "4f575d4922",
             "agent": "sourcing",
             "kind": "agent_start",
             "title": "选品分析师 接手",
@@ -1614,8 +1614,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 4,
-            "ts": "2026-12-07T21:16:17.337",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "sourcing",
             "kind": "tool_call",
             "title": "review_mining",
@@ -1635,8 +1635,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 5,
-            "ts": "2026-12-07T21:16:17.337",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "sourcing",
             "kind": "tool_call",
             "title": "competitor_scan",
@@ -1650,8 +1650,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 6,
-            "ts": "2026-12-07T21:16:17.337",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "sourcing",
             "kind": "agent_end",
             "title": "选品结论已生成",
@@ -1663,15 +1663,15 @@ window.OFFLINE_DATA = {
                 "matte",
                 "finish"
               ],
-              "latency_ms": 1.89
+              "latency_ms": 1.847
             },
             "latency_ms": 0.0,
             "cost_cny": 0.0
           },
           {
             "seq": 7,
-            "ts": "2026-12-07T21:16:17.337",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "listing",
             "kind": "agent_start",
             "title": "Listing 文案官 接手",
@@ -1688,8 +1688,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 8,
-            "ts": "2026-12-07T21:16:17.337",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "listing",
             "kind": "tool_call",
             "title": "generate_listing",
@@ -1703,8 +1703,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 9,
-            "ts": "2026-12-07T21:16:17.338",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "listing",
             "kind": "tool_call",
             "title": "validate_schema",
@@ -1718,8 +1718,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 10,
-            "ts": "2026-12-07T21:16:17.338",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "listing",
             "kind": "agent_end",
             "title": "Listing 草稿已生成",
@@ -1732,8 +1732,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 11,
-            "ts": "2026-12-07T21:16:17.338",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.919",
+            "session_id": "4f575d4922",
             "agent": "compliance",
             "kind": "agent_start",
             "title": "合规审查官 接手",
@@ -1750,8 +1750,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 12,
-            "ts": "2026-12-07T21:16:17.338",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.920",
+            "session_id": "4f575d4922",
             "agent": "compliance",
             "kind": "tool_call",
             "title": "check_banned_terms",
@@ -1765,8 +1765,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 13,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "compliance",
             "kind": "tool_call",
             "title": "rag_lookup",
@@ -1785,8 +1785,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 14,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "compliance",
             "kind": "gate",
             "title": "闸门判定",
@@ -1800,8 +1800,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 15,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "pricing",
             "kind": "agent_start",
             "title": "定价策略师 接手",
@@ -1818,8 +1818,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 16,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "pricing",
             "kind": "tool_call",
             "title": "suggest_price",
@@ -1833,8 +1833,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 17,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "pricing",
             "kind": "agent_end",
             "title": "定价建议已生成",
@@ -1847,8 +1847,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 18,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "service",
             "kind": "agent_start",
             "title": "客服主管 接手",
@@ -1864,8 +1864,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 19,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "service",
             "kind": "tool_call",
             "title": "faq_generate",
@@ -1878,8 +1878,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 20,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "service",
             "kind": "approval_required",
             "title": "写操作等待人工批准",
@@ -1887,15 +1887,15 @@ window.OFFLINE_DATA = {
               "tool": "kb_write",
               "effect": "写入客服知识库",
               "count": 2,
-              "task_id": "64e0e7ef92"
+              "task_id": "a5301b81fb"
             },
             "latency_ms": 0.0,
             "cost_cny": 0.0
           },
           {
             "seq": 21,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "service",
             "kind": "agent_end",
             "title": "FAQ 草稿已生成（未写库）",
@@ -1907,25 +1907,25 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 22,
-            "ts": "2026-12-07T21:16:17.339",
-            "session_id": "a33b74dedc",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "4f575d4922",
             "agent": "orchestrator",
             "kind": "result",
             "title": "任务完成",
             "detail": {
               "agents": 5,
-              "elapsed_ms": 4.196,
+              "elapsed_ms": 3.95,
               "blocked_at": null
             },
-            "latency_ms": 4.196,
+            "latency_ms": 3.95,
             "cost_cny": 0.0
           }
         ],
-        "elapsed_ms": 4.196,
+        "elapsed_ms": 3.95,
         "cost_cny": 0.0,
         "blocked_at": null,
         "pending_approval": {
-          "task_id": "64e0e7ef92",
+          "task_id": "a5301b81fb",
           "effect": "写入客服知识库",
           "count": 2
         },
@@ -1936,7 +1936,7 @@ window.OFFLINE_DATA = {
       "key": "审查",
       "message": "审查文案：This is the best tumbler",
       "result": {
-        "session_id": "f265a0e4d2",
+        "session_id": "9822ba6108",
         "agent": {
           "id": "compliance",
           "name": "合规审查官",
@@ -2023,8 +2023,8 @@ window.OFFLINE_DATA = {
         "events": [
           {
             "seq": 1,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "9822ba6108",
             "agent": "orchestrator",
             "kind": "route",
             "title": "意图路由",
@@ -2041,8 +2041,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 2,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "9822ba6108",
             "agent": "compliance",
             "kind": "agent_start",
             "title": "合规审查官 接手",
@@ -2059,8 +2059,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 3,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.921",
+            "session_id": "9822ba6108",
             "agent": "compliance",
             "kind": "tool_call",
             "title": "check_banned_terms",
@@ -2074,8 +2074,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 4,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.922",
+            "session_id": "9822ba6108",
             "agent": "compliance",
             "kind": "tool_call",
             "title": "rag_lookup",
@@ -2094,8 +2094,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 5,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.922",
+            "session_id": "9822ba6108",
             "agent": "compliance",
             "kind": "gate",
             "title": "闸门判定",
@@ -2109,8 +2109,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 6,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.922",
+            "session_id": "9822ba6108",
             "agent": "orchestrator",
             "kind": "halt",
             "title": "流程因闸门阻断而终止",
@@ -2123,21 +2123,21 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 7,
-            "ts": "2026-12-07T21:16:17.340",
-            "session_id": "f265a0e4d2",
+            "ts": "2026-12-07T21:41:14.922",
+            "session_id": "9822ba6108",
             "agent": "orchestrator",
             "kind": "result",
             "title": "任务完成",
             "detail": {
               "agents": 1,
-              "elapsed_ms": 0.957,
+              "elapsed_ms": 0.937,
               "blocked_at": "compliance"
             },
-            "latency_ms": 0.957,
+            "latency_ms": 0.937,
             "cost_cny": 0.0
           }
         ],
-        "elapsed_ms": 0.957,
+        "elapsed_ms": 0.937,
         "cost_cny": 0.0,
         "blocked_at": "compliance",
         "pending_approval": null,
@@ -2148,7 +2148,7 @@ window.OFFLINE_DATA = {
       "key": "建议价",
       "message": "给这款杯子算美国站建议价",
       "result": {
-        "session_id": "496bfb3064",
+        "session_id": "f0c45974b2",
         "agent": {
           "id": "pricing",
           "name": "定价策略师",
@@ -2231,8 +2231,8 @@ window.OFFLINE_DATA = {
         "events": [
           {
             "seq": 1,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "496bfb3064",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "f0c45974b2",
             "agent": "orchestrator",
             "kind": "route",
             "title": "意图路由",
@@ -2249,8 +2249,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 2,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "496bfb3064",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "f0c45974b2",
             "agent": "pricing",
             "kind": "agent_start",
             "title": "定价策略师 接手",
@@ -2267,8 +2267,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 3,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "496bfb3064",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "f0c45974b2",
             "agent": "pricing",
             "kind": "tool_call",
             "title": "suggest_price",
@@ -2282,8 +2282,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 4,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "496bfb3064",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "f0c45974b2",
             "agent": "pricing",
             "kind": "agent_end",
             "title": "定价建议已生成",
@@ -2296,21 +2296,21 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 5,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "496bfb3064",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "f0c45974b2",
             "agent": "orchestrator",
             "kind": "result",
             "title": "任务完成",
             "detail": {
               "agents": 1,
-              "elapsed_ms": 0.461,
+              "elapsed_ms": 0.593,
               "blocked_at": null
             },
-            "latency_ms": 0.461,
+            "latency_ms": 0.593,
             "cost_cny": 0.0
           }
         ],
-        "elapsed_ms": 0.461,
+        "elapsed_ms": 0.593,
         "cost_cny": 0.0,
         "blocked_at": null,
         "pending_approval": null,
@@ -2321,7 +2321,7 @@ window.OFFLINE_DATA = {
       "key": "评论",
       "message": "分析这款保温杯的评论卖点",
       "result": {
-        "session_id": "eea8cab3f5",
+        "session_id": "6be4a8866d",
         "agent": {
           "id": "sourcing",
           "name": "选品分析师",
@@ -2397,8 +2397,8 @@ window.OFFLINE_DATA = {
         "events": [
           {
             "seq": 1,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "eea8cab3f5",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "6be4a8866d",
             "agent": "orchestrator",
             "kind": "route",
             "title": "意图路由",
@@ -2415,8 +2415,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 2,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "eea8cab3f5",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "6be4a8866d",
             "agent": "sourcing",
             "kind": "agent_start",
             "title": "选品分析师 接手",
@@ -2432,8 +2432,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 3,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "eea8cab3f5",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "6be4a8866d",
             "agent": "sourcing",
             "kind": "tool_call",
             "title": "review_mining",
@@ -2453,8 +2453,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 4,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "eea8cab3f5",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "6be4a8866d",
             "agent": "sourcing",
             "kind": "tool_call",
             "title": "competitor_scan",
@@ -2468,8 +2468,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 5,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "eea8cab3f5",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "6be4a8866d",
             "agent": "sourcing",
             "kind": "agent_end",
             "title": "选品结论已生成",
@@ -2481,28 +2481,28 @@ window.OFFLINE_DATA = {
                 "matte",
                 "finish"
               ],
-              "latency_ms": 0.106
+              "latency_ms": 0.175
             },
             "latency_ms": 0.0,
             "cost_cny": 0.0
           },
           {
             "seq": 6,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "eea8cab3f5",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "6be4a8866d",
             "agent": "orchestrator",
             "kind": "result",
             "title": "任务完成",
             "detail": {
               "agents": 1,
-              "elapsed_ms": 0.136,
+              "elapsed_ms": 0.241,
               "blocked_at": null
             },
-            "latency_ms": 0.136,
+            "latency_ms": 0.241,
             "cost_cny": 0.0
           }
         ],
-        "elapsed_ms": 0.136,
+        "elapsed_ms": 0.241,
         "cost_cny": 0.0,
         "blocked_at": null,
         "pending_approval": null,
@@ -2513,7 +2513,7 @@ window.OFFLINE_DATA = {
       "key": "FAQ",
       "message": "生成退换货 FAQ",
       "result": {
-        "session_id": "e454ef2f75",
+        "session_id": "04bb0a9671",
         "agent": {
           "id": "service",
           "name": "客服主管",
@@ -2568,8 +2568,8 @@ window.OFFLINE_DATA = {
         "events": [
           {
             "seq": 1,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "e454ef2f75",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "04bb0a9671",
             "agent": "orchestrator",
             "kind": "route",
             "title": "意图路由",
@@ -2586,8 +2586,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 2,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "e454ef2f75",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "04bb0a9671",
             "agent": "service",
             "kind": "agent_start",
             "title": "客服主管 接手",
@@ -2603,8 +2603,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 3,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "e454ef2f75",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "04bb0a9671",
             "agent": "service",
             "kind": "tool_call",
             "title": "faq_generate",
@@ -2617,8 +2617,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 4,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "e454ef2f75",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "04bb0a9671",
             "agent": "service",
             "kind": "approval_required",
             "title": "写操作等待人工批准",
@@ -2626,15 +2626,15 @@ window.OFFLINE_DATA = {
               "tool": "kb_write",
               "effect": "写入客服知识库",
               "count": 2,
-              "task_id": "6081976191"
+              "task_id": "b4e87c5a72"
             },
             "latency_ms": 0.0,
             "cost_cny": 0.0
           },
           {
             "seq": 5,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "e454ef2f75",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "04bb0a9671",
             "agent": "service",
             "kind": "agent_end",
             "title": "FAQ 草稿已生成（未写库）",
@@ -2646,25 +2646,25 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 6,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "e454ef2f75",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "04bb0a9671",
             "agent": "orchestrator",
             "kind": "result",
             "title": "任务完成",
             "detail": {
               "agents": 1,
-              "elapsed_ms": 0.129,
+              "elapsed_ms": 0.249,
               "blocked_at": null
             },
-            "latency_ms": 0.129,
+            "latency_ms": 0.249,
             "cost_cny": 0.0
           }
         ],
-        "elapsed_ms": 0.129,
+        "elapsed_ms": 0.249,
         "cost_cny": 0.0,
         "blocked_at": null,
         "pending_approval": {
-          "task_id": "6081976191",
+          "task_id": "b4e87c5a72",
           "effect": "写入客服知识库",
           "count": 2
         },
@@ -2675,7 +2675,7 @@ window.OFFLINE_DATA = {
       "key": "Listing",
       "message": "生成美国站英文 Listing",
       "result": {
-        "session_id": "8ead3da85a",
+        "session_id": "a4243fd66a",
         "agent": {
           "id": "listing",
           "name": "Listing 文案官",
@@ -2755,8 +2755,8 @@ window.OFFLINE_DATA = {
         "events": [
           {
             "seq": 1,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "8ead3da85a",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "a4243fd66a",
             "agent": "orchestrator",
             "kind": "route",
             "title": "意图路由",
@@ -2773,8 +2773,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 2,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "8ead3da85a",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "a4243fd66a",
             "agent": "listing",
             "kind": "agent_start",
             "title": "Listing 文案官 接手",
@@ -2791,8 +2791,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 3,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "8ead3da85a",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "a4243fd66a",
             "agent": "listing",
             "kind": "tool_call",
             "title": "generate_listing",
@@ -2806,8 +2806,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 4,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "8ead3da85a",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "a4243fd66a",
             "agent": "listing",
             "kind": "tool_call",
             "title": "validate_schema",
@@ -2821,8 +2821,8 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 5,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "8ead3da85a",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "a4243fd66a",
             "agent": "listing",
             "kind": "agent_end",
             "title": "Listing 草稿已生成",
@@ -2835,21 +2835,21 @@ window.OFFLINE_DATA = {
           },
           {
             "seq": 6,
-            "ts": "2026-12-07T21:16:17.341",
-            "session_id": "8ead3da85a",
+            "ts": "2026-12-07T21:41:14.923",
+            "session_id": "a4243fd66a",
             "agent": "orchestrator",
             "kind": "result",
             "title": "任务完成",
             "detail": {
               "agents": 1,
-              "elapsed_ms": 0.081,
+              "elapsed_ms": 0.105,
               "blocked_at": null
             },
-            "latency_ms": 0.081,
+            "latency_ms": 0.105,
             "cost_cny": 0.0
           }
         ],
-        "elapsed_ms": 0.081,
+        "elapsed_ms": 0.105,
         "cost_cny": 0.0,
         "blocked_at": null,
         "pending_approval": null,

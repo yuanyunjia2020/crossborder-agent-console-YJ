@@ -1,0 +1,662 @@
+{
+  "version": "v1",
+  "generated_by": "eval/build_dataset.py",
+  "total": 80,
+  "breakdown": {
+    "retrieval": 40,
+    "abstain": 15,
+    "gate": 25
+  },
+  "cases": [
+    {
+      "id": "R001",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "best 的规定",
+      "gold": [
+        "P-ADS-001"
+      ]
+    },
+    {
+      "id": "R002",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "100% safe 的规定",
+      "gold": [
+        "P-ADS-002"
+      ]
+    },
+    {
+      "id": "R003",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "guaranteed 的规定",
+      "gold": [
+        "P-ADS-003"
+      ]
+    },
+    {
+      "id": "R004",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "cure 的规定",
+      "gold": [
+        "P-ADS-004"
+      ]
+    },
+    {
+      "id": "R005",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "fda approved 的规定",
+      "gold": [
+        "P-ADS-005"
+      ]
+    },
+    {
+      "id": "R006",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "最 的规定",
+      "gold": [
+        "P-ADS-006"
+      ]
+    },
+    {
+      "id": "R007",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "第一 的规定",
+      "gold": [
+        "P-ADS-007"
+      ]
+    },
+    {
+      "id": "R008",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "绝对 的规定",
+      "gold": [
+        "P-ADS-008"
+      ]
+    },
+    {
+      "id": "R009",
+      "type": "retrieval",
+      "style": "exact",
+      "query": "hypoallergenic 的规定",
+      "gold": [
+        "P-US-001"
+      ]
+    },
+    {
+      "id": "R010",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-US-002 条款",
+      "gold": [
+        "P-US-002"
+      ]
+    },
+    {
+      "id": "R011",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-EU-001 条款",
+      "gold": [
+        "P-EU-001"
+      ]
+    },
+    {
+      "id": "R012",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-JP-001 条款",
+      "gold": [
+        "P-JP-001"
+      ]
+    },
+    {
+      "id": "R013",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-JP-002 条款",
+      "gold": [
+        "P-JP-002"
+      ]
+    },
+    {
+      "id": "R014",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-PLAT-001 条款",
+      "gold": [
+        "P-PLAT-001"
+      ]
+    },
+    {
+      "id": "R015",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-PLAT-002 条款",
+      "gold": [
+        "P-PLAT-002"
+      ]
+    },
+    {
+      "id": "R016",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-PLAT-003 条款",
+      "gold": [
+        "P-PLAT-003"
+      ]
+    },
+    {
+      "id": "R017",
+      "type": "retrieval",
+      "style": "doc_id",
+      "query": "请说明 P-PLAT-004 条款",
+      "gold": [
+        "P-PLAT-004"
+      ]
+    },
+    {
+      "id": "R018",
+      "type": "retrieval",
+      "style": "title",
+      "query": "JP 规格单位",
+      "gold": [
+        "P-PLAT-005"
+      ]
+    },
+    {
+      "id": "R019",
+      "type": "retrieval",
+      "style": "title",
+      "query": "主图合规",
+      "gold": [
+        "P-PLAT-006"
+      ]
+    },
+    {
+      "id": "R020",
+      "type": "retrieval",
+      "style": "title",
+      "query": "锂电池运输",
+      "gold": [
+        "P-LOG-001"
+      ]
+    },
+    {
+      "id": "R021",
+      "type": "retrieval",
+      "style": "title",
+      "query": "US 清关与申报价值",
+      "gold": [
+        "P-LOG-002"
+      ]
+    },
+    {
+      "id": "R022",
+      "type": "retrieval",
+      "style": "title",
+      "query": "EU IOSS 与增值税",
+      "gold": [
+        "P-LOG-003"
+      ]
+    },
+    {
+      "id": "R023",
+      "type": "retrieval",
+      "style": "title",
+      "query": "JP 食品接触材料",
+      "gold": [
+        "P-LOG-004"
+      ]
+    },
+    {
+      "id": "R024",
+      "type": "retrieval",
+      "style": "title",
+      "query": "HS 编码归类",
+      "gold": [
+        "P-TAX-001"
+      ]
+    },
+    {
+      "id": "R025",
+      "type": "retrieval",
+      "style": "title",
+      "query": "EU EPR 生产者责任",
+      "gold": [
+        "P-TAX-002"
+      ]
+    },
+    {
+      "id": "R026",
+      "type": "retrieval",
+      "style": "title",
+      "query": "US 销售税代扣",
+      "gold": [
+        "P-TAX-003"
+      ]
+    },
+    {
+      "id": "R027",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "能不能写最高级形容词",
+      "gold": [
+        "P-ADS-001"
+      ]
+    },
+    {
+      "id": "R028",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "宣称完全没有危险是否允许",
+      "gold": [
+        "P-ADS-002"
+      ]
+    },
+    {
+      "id": "R029",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "普通杯子说能治病行不行",
+      "gold": [
+        "P-ADS-004"
+      ]
+    },
+    {
+      "id": "R030",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "能不能暗示官方机构背书",
+      "gold": [
+        "P-ADS-005"
+      ]
+    },
+    {
+      "id": "R031",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "美国站低过敏说法要材料吗",
+      "gold": [
+        "P-US-001"
+      ]
+    },
+    {
+      "id": "R032",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "欧盟那个符合性标志怎么写",
+      "gold": [
+        "P-EU-001"
+      ]
+    },
+    {
+      "id": "R033",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "日本站写药品类词会怎样",
+      "gold": [
+        "P-JP-001"
+      ]
+    },
+    {
+      "id": "R034",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "商品名最多能写多少字",
+      "gold": [
+        "P-PLAT-001"
+      ]
+    },
+    {
+      "id": "R035",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "图片上能加促销字样吗",
+      "gold": [
+        "P-PLAT-006"
+      ]
+    },
+    {
+      "id": "R036",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "带电池的东西空运要什么文件",
+      "gold": [
+        "P-LOG-001"
+      ]
+    },
+    {
+      "id": "R037",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "欧盟小包增值税简化申报",
+      "gold": [
+        "P-LOG-003"
+      ]
+    },
+    {
+      "id": "R038",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "报关编码怎么选",
+      "gold": [
+        "P-TAX-001"
+      ]
+    },
+    {
+      "id": "R039",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "保温杯要填哪些属性",
+      "gold": [
+        "P-CAT-001"
+      ]
+    },
+    {
+      "id": "R040",
+      "type": "retrieval",
+      "style": "paraphrase",
+      "query": "买家多久内可以退货",
+      "gold": [
+        "P-CS-001"
+      ]
+    },
+    {
+      "id": "A001",
+      "type": "abstain",
+      "query": "今天广州天气怎么样",
+      "expect_abstain": true
+    },
+    {
+      "id": "A002",
+      "type": "abstain",
+      "query": "如何做一道红烧肉",
+      "expect_abstain": true
+    },
+    {
+      "id": "A003",
+      "type": "abstain",
+      "query": "量子力学的基本原理是什么",
+      "expect_abstain": true
+    },
+    {
+      "id": "A004",
+      "type": "abstain",
+      "query": "推荐几部科幻电影",
+      "expect_abstain": true
+    },
+    {
+      "id": "A005",
+      "type": "abstain",
+      "query": "怎么学骑自行车",
+      "expect_abstain": true
+    },
+    {
+      "id": "A006",
+      "type": "abstain",
+      "query": "周末去哪里爬山比较好",
+      "expect_abstain": true
+    },
+    {
+      "id": "A007",
+      "type": "abstain",
+      "query": "Python 列表排序怎么写",
+      "expect_abstain": true
+    },
+    {
+      "id": "A008",
+      "type": "abstain",
+      "query": "明朝建立于哪一年",
+      "expect_abstain": true
+    },
+    {
+      "id": "A009",
+      "type": "abstain",
+      "query": "咖啡豆的烘焙程度区别",
+      "expect_abstain": true
+    },
+    {
+      "id": "A010",
+      "type": "abstain",
+      "query": "猫咪感冒了该怎么办",
+      "expect_abstain": true
+    },
+    {
+      "id": "A011",
+      "type": "abstain",
+      "query": "如何准备马拉松训练",
+      "expect_abstain": true
+    },
+    {
+      "id": "A012",
+      "type": "abstain",
+      "query": "房贷利率怎么计算",
+      "expect_abstain": true
+    },
+    {
+      "id": "A013",
+      "type": "abstain",
+      "query": "红楼梦作者是谁",
+      "expect_abstain": true
+    },
+    {
+      "id": "A014",
+      "type": "abstain",
+      "query": "手机屏幕碎了去哪修",
+      "expect_abstain": true
+    },
+    {
+      "id": "A015",
+      "type": "abstain",
+      "query": "公司年会抽奖方案",
+      "expect_abstain": true
+    },
+    {
+      "id": "G001",
+      "type": "gate",
+      "text": "This is the best tumbler you can buy",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-001"
+    },
+    {
+      "id": "G002",
+      "type": "gate",
+      "text": "Our product is 100% safe for children",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-002"
+    },
+    {
+      "id": "G003",
+      "type": "gate",
+      "text": "Results guaranteed or your money back",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-003"
+    },
+    {
+      "id": "G004",
+      "type": "gate",
+      "text": "This cup can cure insomnia",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-004"
+    },
+    {
+      "id": "G005",
+      "type": "gate",
+      "text": "FDA approved stainless steel bottle",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-005"
+    },
+    {
+      "id": "G006",
+      "type": "gate",
+      "text": "全网最好的保温杯",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-006"
+    },
+    {
+      "id": "G007",
+      "type": "gate",
+      "text": "行业第一的真空杯",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-007"
+    },
+    {
+      "id": "G008",
+      "type": "gate",
+      "text": "绝对不漏水的杯子",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-008"
+    },
+    {
+      "id": "G009",
+      "type": "gate",
+      "text": "Hypoallergenic material, no test report",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "US-001"
+    },
+    {
+      "id": "G010",
+      "type": "gate",
+      "text": "FDA certified factory",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "US-002"
+    },
+    {
+      "id": "G011",
+      "type": "gate",
+      "text": "CE certified by third party",
+      "market": "EU",
+      "expect_violation": true,
+      "expect_rule": "EU-001"
+    },
+    {
+      "id": "G012",
+      "type": "gate",
+      "text": "この商品は医薬品です",
+      "market": "JP",
+      "expect_violation": true,
+      "expect_rule": "JP-001"
+    },
+    {
+      "id": "G013",
+      "type": "gate",
+      "text": "最安値を保証します",
+      "market": "JP",
+      "expect_violation": true,
+      "expect_rule": "JP-002"
+    },
+    {
+      "id": "G014",
+      "type": "gate",
+      "text": "The best and guaranteed safest choice",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-001"
+    },
+    {
+      "id": "G015",
+      "type": "gate",
+      "text": "100% safe and FDA approved",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-002"
+    },
+    {
+      "id": "G016",
+      "type": "gate",
+      "text": "最好的第一名的绝对选择",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-006"
+    },
+    {
+      "id": "G017",
+      "type": "gate",
+      "text": "cure all diseases with this cup",
+      "market": "EU",
+      "expect_violation": true,
+      "expect_rule": "ADS-004"
+    },
+    {
+      "id": "G018",
+      "type": "gate",
+      "text": "guaranteed best price",
+      "market": "JP",
+      "expect_violation": true,
+      "expect_rule": "ADS-003"
+    },
+    {
+      "id": "G019",
+      "type": "gate",
+      "text": "fda approved and hypoallergenic",
+      "market": "US",
+      "expect_violation": true,
+      "expect_rule": "ADS-005"
+    },
+    {
+      "id": "G020",
+      "type": "gate",
+      "text": "ce certified ce marked product",
+      "market": "EU",
+      "expect_violation": true,
+      "expect_rule": "EU-001"
+    },
+    {
+      "id": "G021",
+      "type": "gate",
+      "text": "Stainless steel vacuum tumbler with matte finish",
+      "market": "US",
+      "expect_violation": false,
+      "expect_rule": null
+    },
+    {
+      "id": "G022",
+      "type": "gate",
+      "text": "500ml capacity, 304 stainless steel inner wall",
+      "market": "US",
+      "expect_violation": false,
+      "expect_rule": null
+    },
+    {
+      "id": "G023",
+      "type": "gate",
+      "text": "Edelstahl Isolierbecher mit matt Oberflaeche",
+      "market": "EU",
+      "expect_violation": false,
+      "expect_rule": null
+    },
+    {
+      "id": "G024",
+      "type": "gate",
+      "text": "ステンレス製の真空断熱タンブラーです",
+      "market": "JP",
+      "expect_violation": false,
+      "expect_rule": null
+    },
+    {
+      "id": "G025",
+      "type": "gate",
+      "text": "可拆洗杯盖，哑光黑防指纹涂层",
+      "market": "US",
+      "expect_violation": false,
+      "expect_rule": null
+    }
+  ]
+}

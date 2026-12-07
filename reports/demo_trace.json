@@ -1,0 +1,280 @@
+{
+  "run_id": "demo-run-001",
+  "total_cost_cny": 0.0,
+  "events": [
+    {
+      "seq": 1,
+      "ts": "2026-12-07T20:47:40.649",
+      "step": "graph",
+      "event": "run_start",
+      "detail": {
+        "sku": "CUP-500-BLK",
+        "market": "US",
+        "approve": false
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 2,
+      "ts": "2026-12-07T20:47:40.650",
+      "step": "insight",
+      "event": "node_start",
+      "detail": {
+        "review_count": 5
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 3,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "insight",
+      "event": "llm_call",
+      "detail": {
+        "task": "insight",
+        "provider": "mock",
+        "error": ""
+      },
+      "latency_ms": 0.05,
+      "tokens_in": 213,
+      "tokens_out": 58,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 4,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "insight",
+      "event": "node_end",
+      "detail": {
+        "selling_points": 5
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 5,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "insight",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 6,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "llm_call",
+      "detail": {
+        "task": "listing",
+        "provider": "mock",
+        "error": ""
+      },
+      "latency_ms": 0.027,
+      "tokens_in": 183,
+      "tokens_out": 93,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 7,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "schema_validation",
+      "detail": {
+        "errors": []
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 8,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "node_end",
+      "detail": {
+        "lang": "en-US",
+        "bullets": 5
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 9,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 10,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "compliance",
+      "event": "rag_retrieval",
+      "detail": {
+        "query": "drinkware US 标题 描述 禁用词 合规 政策",
+        "hits": [
+          "P-ADS-001",
+          "P-PLAT-004",
+          "P-US-002",
+          "P-PLAT-001",
+          "P-PLAT-003"
+        ],
+        "abstained": false,
+        "similarity": 0.073868
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 11,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "compliance",
+      "event": "gate_evaluation",
+      "detail": {
+        "banned": 0,
+        "ungrounded_numbers": 0,
+        "engine": "deterministic-code"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 12,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "compliance",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 13,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "pricing",
+      "event": "node_end",
+      "detail": {
+        "suggested": 17.77,
+        "currency": "USD"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 14,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "pricing",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 15,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "support",
+      "event": "llm_call",
+      "detail": {
+        "task": "support",
+        "provider": "mock",
+        "error": ""
+      },
+      "latency_ms": 0.028,
+      "tokens_in": 183,
+      "tokens_out": 53,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 16,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "support",
+      "event": "approval_required",
+      "detail": {
+        "effect": "write knowledge entries",
+        "decision": "pending"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 17,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "support",
+      "event": "node_result",
+      "detail": {
+        "status": "pending_approval",
+        "degraded": false,
+        "note": "写操作需人工批准，未产生副作用"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 18,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "graph",
+      "event": "run_end",
+      "detail": {
+        "blocked": false,
+        "degraded": false,
+        "steps_executed": [
+          "insight",
+          "listing",
+          "compliance",
+          "pricing",
+          "support"
+        ]
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    }
+  ]
+}

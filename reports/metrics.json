@@ -1,0 +1,84 @@
+{
+  "dataset_version": "v1",
+  "dataset_total": 80,
+  "baseline_v1_recall": {
+    "keyword": 0.775,
+    "vector": 0.775,
+    "hybrid": 0.775,
+    "hybrid+rerank": 0.8
+  },
+  "retrieval": [
+    {
+      "config": "keyword",
+      "recall_at_5": 0.975,
+      "mrr": 0.9333,
+      "hits": 39,
+      "total": 40
+    },
+    {
+      "config": "vector",
+      "recall_at_5": 0.95,
+      "mrr": 0.8363,
+      "hits": 38,
+      "total": 40
+    },
+    {
+      "config": "hybrid",
+      "recall_at_5": 0.975,
+      "mrr": 0.9625,
+      "hits": 39,
+      "total": 40
+    },
+    {
+      "config": "hybrid+rerank",
+      "recall_at_5": 0.975,
+      "mrr": 0.8958,
+      "hits": 39,
+      "total": 40
+    }
+  ],
+  "retrieval_failures_hybrid_rerank": [
+    "R034 [paraphrase] 商品名最多能写多少字"
+  ],
+  "retrieval_failure_counts": {
+    "keyword": 1,
+    "vector": 2,
+    "hybrid": 1,
+    "hybrid+rerank": 1
+  },
+  "abstain": {
+    "correct": 14,
+    "total": 15,
+    "accuracy": 0.9333,
+    "errors": [
+      "A007 Python 列表排序怎么写"
+    ],
+    "control_non_abstain_on_relevant": 33,
+    "control_total": 40,
+    "unrelated_similarity_mean": 0.006391,
+    "relevant_similarity_mean": 0.261943
+  },
+  "gate": {
+    "correct": 25,
+    "total": 25,
+    "accuracy": 1.0,
+    "violation_recall": 1.0,
+    "false_positive_on_clean": 0,
+    "clean_total": 5,
+    "misses": []
+  },
+  "e2e": {
+    "runs": 20,
+    "blocked_runs": 0,
+    "latency_p95_ms": 0.079,
+    "latency_mean_ms": 0.0673,
+    "cost_mock_cny_per_run": 0.0,
+    "cost_real_estimate_cny_per_run": 0.004764,
+    "cost_note": "真实模型成本为按 token 与配置单价的估算值，未实跑真实 API",
+    "citation_grounded_rate": 1.0,
+    "citation_total": 100,
+    "schema_valid_rate": 1.0,
+    "avg_tokens_in_per_run": 579.0,
+    "avg_tokens_out_per_run": 204.0
+  }
+}

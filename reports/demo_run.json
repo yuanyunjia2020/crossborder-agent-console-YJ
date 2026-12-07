@@ -1,0 +1,443 @@
+{
+  "run_id": "demo-run-001",
+  "sku": "CUP-500-BLK",
+  "market": "US",
+  "steps": {
+    "insight": {
+      "step": "insight",
+      "status": "ok",
+      "payload": {
+        "selling_points": [
+          "keeps",
+          "coffee",
+          "hours",
+          "matte",
+          "finish"
+        ],
+        "pain_points": [
+          "颜色选择偏少",
+          "希望有更多容量规格"
+        ],
+        "audience": "通勤与户外饮用人群",
+        "summary": "评论集中于保温时长、容量与防指纹涂层，卖点以客观参数为主。",
+        "review_count": 5,
+        "candidates": [
+          "keeps",
+          "coffee",
+          "hours",
+          "matte",
+          "finish",
+          "500ml 容量",
+          "304 不锈钢内胆"
+        ]
+      },
+      "evidence": [],
+      "degraded": false,
+      "note": ""
+    },
+    "listing": {
+      "step": "listing",
+      "status": "ok",
+      "payload": {
+        "title": "Stainless Steel Vacuum Insulated Tumbler | 不锈钢真空保温杯 500ml 哑光黑",
+        "lang": "en-US",
+        "bullets": [
+          "500ml 容量",
+          "304 不锈钢内胆",
+          "真空断热结构",
+          "哑光黑防指纹涂层",
+          "可拆洗杯盖"
+        ],
+        "keywords": [
+          "vacuum insulated",
+          "stainless steel",
+          "commute",
+          "leak resistant"
+        ],
+        "disclaimer": "参数均来自商品原始资料，未做数值推断。"
+      },
+      "evidence": [],
+      "degraded": false,
+      "note": ""
+    },
+    "compliance": {
+      "step": "compliance",
+      "status": "ok",
+      "payload": {
+        "abstained": false,
+        "rag_answer": "依据以下政策条款生成：P-ADS-001；P-PLAT-004；P-US-002",
+        "violations": [],
+        "ungrounded_numbers": [],
+        "policies_checked": [
+          "P-ADS-001",
+          "P-PLAT-004",
+          "P-US-002",
+          "P-PLAT-001",
+          "P-PLAT-003"
+        ],
+        "engine": "LLM 只产草稿；违规判定由代码执行"
+      },
+      "evidence": [
+        {
+          "doc_id": "P-ADS-001",
+          "quote": "商品标题与描述不得使用 best、最好的、最顶级等绝对化最高级表述。Deck: absolute superlatives such as best are prohibited in listings.",
+          "score": 0.032018,
+          "channel": "hybrid"
+        },
+        {
+          "doc_id": "P-PLAT-004",
+          "quote": "欧盟站需为销售目的国提供对应语言标题与描述，机器直译导致的词义偏差需人工复核。",
+          "score": 0.031514,
+          "channel": "hybrid"
+        },
+        {
+          "doc_id": "P-US-002",
+          "quote": "美国站禁止使用 fda certified 这一不存在的认证名称，正确表述为 FDA registered（如适用）。",
+          "score": 0.031099,
+          "channel": "hybrid"
+        },
+        {
+          "doc_id": "P-PLAT-001",
+          "quote": "主流平台商品标题建议控制在 200 字符以内，前 60 字符需包含品牌、核心品类与关键属性。",
+          "score": 0.03055,
+          "channel": "hybrid"
+        },
+        {
+          "doc_id": "P-PLAT-003",
+          "quote": "美国站颜色与尺寸变体应合并到同一父 ASIN，不得拆成独立 listing 重复铺货。",
+          "score": 0.030159,
+          "channel": "hybrid"
+        }
+      ],
+      "degraded": false,
+      "note": ""
+    },
+    "pricing": {
+      "step": "pricing",
+      "status": "ok",
+      "payload": {
+        "currency": "USD",
+        "cny_per_unit": 7.25,
+        "cost_cny": 38.0,
+        "shipping_cny": 18.0,
+        "commission_rate": 0.15,
+        "target_margin": 0.35,
+        "floor_price": 15.45,
+        "competitor_avg": 24.47,
+        "suggested_price": 17.77,
+        "rationale": "取 成本底线×1.15 与 竞品均价×0.85 的较小值，避免定价高于竞品带",
+        "hs_code": "9617.00",
+        "disclaimer": "汇率为演示固定值，非实时行情；HS 编码需以海关裁定为准"
+      },
+      "evidence": [],
+      "degraded": false,
+      "note": ""
+    },
+    "support": {
+      "step": "support",
+      "status": "pending_approval",
+      "payload": {
+        "draft": {
+          "faq": [
+            {
+              "q": "是否支持退换货",
+              "a": "依据 P-CS-001，签收后 30 天内可申请。",
+              "policy_id": "P-CS-001"
+            },
+            {
+              "q": "材质与容量",
+              "a": "依据 P-CAT-001，需展示容量与材质属性。",
+              "policy_id": "P-CAT-001"
+            }
+          ]
+        },
+        "effect": "write knowledge entries",
+        "decision": "pending"
+      },
+      "evidence": [],
+      "degraded": false,
+      "note": "写操作需人工批准，未产生副作用"
+    }
+  },
+  "trace": [
+    {
+      "seq": 1,
+      "ts": "2026-12-07T20:47:40.649",
+      "step": "graph",
+      "event": "run_start",
+      "detail": {
+        "sku": "CUP-500-BLK",
+        "market": "US",
+        "approve": false
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 2,
+      "ts": "2026-12-07T20:47:40.650",
+      "step": "insight",
+      "event": "node_start",
+      "detail": {
+        "review_count": 5
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 3,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "insight",
+      "event": "llm_call",
+      "detail": {
+        "task": "insight",
+        "provider": "mock",
+        "error": ""
+      },
+      "latency_ms": 0.05,
+      "tokens_in": 213,
+      "tokens_out": 58,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 4,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "insight",
+      "event": "node_end",
+      "detail": {
+        "selling_points": 5
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 5,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "insight",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 6,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "llm_call",
+      "detail": {
+        "task": "listing",
+        "provider": "mock",
+        "error": ""
+      },
+      "latency_ms": 0.027,
+      "tokens_in": 183,
+      "tokens_out": 93,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 7,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "schema_validation",
+      "detail": {
+        "errors": []
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 8,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "node_end",
+      "detail": {
+        "lang": "en-US",
+        "bullets": 5
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 9,
+      "ts": "2026-12-07T20:47:40.651",
+      "step": "listing",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 10,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "compliance",
+      "event": "rag_retrieval",
+      "detail": {
+        "query": "drinkware US 标题 描述 禁用词 合规 政策",
+        "hits": [
+          "P-ADS-001",
+          "P-PLAT-004",
+          "P-US-002",
+          "P-PLAT-001",
+          "P-PLAT-003"
+        ],
+        "abstained": false,
+        "similarity": 0.073868
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 11,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "compliance",
+      "event": "gate_evaluation",
+      "detail": {
+        "banned": 0,
+        "ungrounded_numbers": 0,
+        "engine": "deterministic-code"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 12,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "compliance",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 13,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "pricing",
+      "event": "node_end",
+      "detail": {
+        "suggested": 17.77,
+        "currency": "USD"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 14,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "pricing",
+      "event": "node_result",
+      "detail": {
+        "status": "ok",
+        "degraded": false,
+        "note": ""
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 15,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "support",
+      "event": "llm_call",
+      "detail": {
+        "task": "support",
+        "provider": "mock",
+        "error": ""
+      },
+      "latency_ms": 0.028,
+      "tokens_in": 183,
+      "tokens_out": 53,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 16,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "support",
+      "event": "approval_required",
+      "detail": {
+        "effect": "write knowledge entries",
+        "decision": "pending"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 17,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "support",
+      "event": "node_result",
+      "detail": {
+        "status": "pending_approval",
+        "degraded": false,
+        "note": "写操作需人工批准，未产生副作用"
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    },
+    {
+      "seq": 18,
+      "ts": "2026-12-07T20:47:40.652",
+      "step": "graph",
+      "event": "run_end",
+      "detail": {
+        "blocked": false,
+        "degraded": false,
+        "steps_executed": [
+          "insight",
+          "listing",
+          "compliance",
+          "pricing",
+          "support"
+        ]
+      },
+      "latency_ms": 0.0,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_cny": 0.0
+    }
+  ],
+  "approved": false,
+  "blocked": false,
+  "degraded": false,
+  "total_cost_cny": 0.0,
+  "total_latency_ms": 0.105
+}

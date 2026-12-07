@@ -1,0 +1,30 @@
+{
+  "version": "v1",
+  "note": "演示用示例数据，非真实商家数据",
+  "product": {
+    "sku": "CUP-500-BLK",
+    "title": "不锈钢真空保温杯 500ml 哑光黑",
+    "category": "drinkware",
+    "cost_cny": 38.0,
+    "target_market": "US",
+    "bullets": [
+      "500ml 容量",
+      "304 不锈钢内胆",
+      "真空断热结构",
+      "哑光黑防指纹涂层",
+      "可拆洗杯盖"
+    ],
+    "reviews": [
+      "Keeps coffee hot for hours, the matte finish does not show fingerprints.",
+      "Great size for my commute, 500ml is exactly what I needed.",
+      "Lid is easy to clean, no leaking in my bag so far.",
+      "Wish it came in more colors, but the black looks premium.",
+      "Keeps drinks cold all afternoon, sturdy stainless steel body."
+    ]
+  },
+  "competitors": [
+    {"brand": "A", "price_usd": 24.9, "rating": 4.5, "reviews": 1820},
+    {"brand": "B", "price_usd": 19.5, "rating": 4.2, "reviews": 940},
+    {"brand": "C", "price_usd": 29.0, "rating": 4.7, "reviews": 310}
+  ]
+}
